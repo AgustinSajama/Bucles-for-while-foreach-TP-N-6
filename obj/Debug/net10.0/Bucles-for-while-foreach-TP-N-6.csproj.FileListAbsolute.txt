@@ -1,0 +1,14 @@
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\bin\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.exe
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\bin\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.deps.json
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\bin\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.runtimeconfig.json
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\bin\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.dll
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\bin\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.pdb
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.AssemblyInfoInputs.cache
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.AssemblyInfo.cs
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.dll
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\refint\Bucles-for-while-foreach-TP-N-6.dll
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.pdb
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\Bucles-for-while-foreach-TP-N-6.genruntimeconfig.cache
+C:\Users\Alumno\Documents\Bucles-for-while-foreach-TP-N-6\obj\Debug\net10.0\ref\Bucles-for-while-foreach-TP-N-6.dll
